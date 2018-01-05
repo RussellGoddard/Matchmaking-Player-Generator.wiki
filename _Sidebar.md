@@ -1,8 +1,13 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# Matchmaking Menu
+* [Distribution of lol ranked players according to OP.GG 12-10-17](https://docs.google.com/spreadsheets/d/1lpa6d6fWpBwRyfn-wEole_jNHkTuFlLy-Mafr5WBtiE/edit?usp=sharing)<br />
+Spreadsheet was pulled from OP.gg and is used as the basis for determining the skill distribution of the player base (how many people at each skill level).
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://google.com
-[usermanual]: https://google.com
+<h2>[Description]</h2>
+[wip]
+<h2>Updates</h2>
+
+[December 11, 2017](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Dec-11,-2017)<br />
+[December 17, 2017](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Dec-17,-2017)<br />
+[January 4, 2018](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Jan-4,-2018)<br />
+
+[spreadsheetlink]: https://docs.google.com/spreadsheets/d/1lpa6d6fWpBwRyfn-wEole_jNHkTuFlLy-Mafr5WBtiE/edit?usp=sharing
