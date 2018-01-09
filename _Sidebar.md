@@ -1,7 +1,4 @@
 # Matchmaking Menu
-* [Distribution of lol ranked players according to OP.GG 12-10-17](https://docs.google.com/spreadsheets/d/1lpa6d6fWpBwRyfn-wEole_jNHkTuFlLy-Mafr5WBtiE/edit?usp=sharing)<br />
-Spreadsheet was pulled from OP.gg and is used as the basis for determining the skill distribution of the player base (how many people at each skill level).
-
 <h2>[Description]</h2>
 Super long term project meant to simulate online matchmaking for a multiplayer game.
 
@@ -14,4 +11,7 @@ Currently learning: Calling c++ code from c#
 [January 4, 2018](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Jan-4,-2018)<br />
 [January 8, 2018]<br />
 
-[spreadsheetlink]: https://docs.google.com/spreadsheets/d/1lpa6d6fWpBwRyfn-wEole_jNHkTuFlLy-Mafr5WBtiE/edit?usp=sharing
+<h2>Other links</h2>
+
+* [Distribution of lol ranked players according to OP.GG 12-10-17](https://docs.google.com/spreadsheets/d/1lpa6d6fWpBwRyfn-wEole_jNHkTuFlLy-Mafr5WBtiE/edit?usp=sharing)<br />
+Spreadsheet was pulled from OP.gg and is used as the basis for determining the skill distribution of the player base (how many people at each skill level).
