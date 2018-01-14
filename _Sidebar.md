@@ -11,6 +11,7 @@ Currently learning: Calling c++ code from c#
 [January 4, 2018](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Jan-4,-2018)<br />
 [January 8, 2018](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Jan-8,-2018)<br />
 [January 11, 2018](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Jan-11,-2018)<br />
+[January 13, 2018](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Jan-13,-2018)<br />
 
 <h2>Other links</h2>
 
