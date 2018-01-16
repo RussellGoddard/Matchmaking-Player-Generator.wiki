@@ -2,7 +2,7 @@
 <h2>[Description]</h2>
 Super long term project meant to simulate online matchmaking for a multiplayer game.
 
-Currently learning: Calling c++ code from c#
+Currently learning: asynchronous code
 
 <h2>Updates</h2>
 
