@@ -4,6 +4,8 @@ Super long term project meant to simulate online matchmaking for a multiplayer g
 
 <h2>Documentation</h2>
 
+[Overview](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Overview)<br />
+
 <br />
 <h2>Updates</h2>
 
