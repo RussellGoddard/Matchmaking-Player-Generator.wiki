@@ -1,9 +1,10 @@
 # Matchmaking Menu
-<h2>[Description]</h2>
+<h2>Description</h2>
 Super long term project meant to simulate online matchmaking for a multiplayer game.
 
-Currently learning: asynchronous code
+<h2>Documentation</h2>
 
+<br />
 <h2>Updates</h2>
 
 [December 11, 2017](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Dec-11,-2017)<br />
