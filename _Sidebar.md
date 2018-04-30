@@ -28,6 +28,7 @@ Super long term project meant to simulate online matchmaking for a multiplayer g
 [January 18, 2018](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Jan-18,-2018)<br />
 [January 25, 2018](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Jan-25,-2018)<br />
 [February 2, 2018](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/Feb-2,-2018)<br />
+[April 29, 2018](https://github.com/RussellGoddard/Matchmaking-Player-Generator/wiki/April-29,-2018)<br />
 
 <h2>Other links</h2>
 
